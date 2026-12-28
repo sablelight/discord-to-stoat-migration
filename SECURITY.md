@@ -4,9 +4,9 @@
 
 | Version | Supported |
 |---------|-----------|
-| latest | ✅ |
-| previous | ✅ (security fixes only) |
-| < older | ❌ |
+| {{LATEST_VERSION}} | ✅ |
+| {{PREVIOUS_VERSION}} | ✅ (security fixes only) |
+| < {{OLDER_VERSION}} | ❌ |
 
 ## Reporting a Vulnerability
 
@@ -19,7 +19,6 @@
    - Click "Report a vulnerability"
    - Fill in the details
 
-2. **Email**: `` with subject `[SECURITY] discord-to-stoat-migration`
 
 ### What to Include
 
@@ -76,7 +75,7 @@ Vulnerabilities will be disclosed via:
 
 ## Contact
 
-For questions about this policy: ``
+For questions about this policy, open an issue in this repository.
 
 ---
 
